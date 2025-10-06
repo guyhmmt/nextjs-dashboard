@@ -102,6 +102,7 @@ async function seedRevenue() {
 }
 
 export async function GET() {
+  return Response.json({ message: 'Disabled.' });
   try {
     const result = await sql.begin((sql) => [
       seedUsers(),
